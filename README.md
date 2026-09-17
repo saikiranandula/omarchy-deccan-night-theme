@@ -36,24 +36,27 @@ generates the terminal, editor, and application configs from that one file.
 ## Wallpapers
 
 Eight scenes, all set at night, warm-lit, and empty of people so they stay
-legible behind terminal windows and text:
+legible behind terminal windows and text. Cycle between them with
+`omarchy theme bg next`.
 
-| File | Scene |
-| --- | --- |
-| `deccan-night-charminar` | The four-arch Charminar floodlit in an open paved plaza |
-| `deccan-night-golkonda` | Golkonda Fort ramparts climbing the hill under a star field |
-| `deccan-night-qutub-tombs` | Qutub Shahi Tombs beside a still reflecting pool |
-| `deccan-night-skyline` | The Durgam Cheruvu cable bridge and HITEC City towers over the lake |
-| `deccan-night-chowmahalla` | Chowmahalla Palace courtyard and fountain |
-| `deccan-night-buddha` | The Hussain Sagar Buddha statue on its lake island |
-| `deccan-night-irani-cafe` | A glass of Irani chai and an Osmania biscuit on a marble table |
-| `deccan-night-biryani` | Hyderabadi dum biryani, seekh kebabs, and raita |
-
-Cycle between them:
-
-```bash
-omarchy theme bg next
-```
+<table>
+<tr>
+  <td width="50%"><img src="backgrounds/deccan-night-charminar.jpg" alt="Charminar"><br><b>Charminar</b><br><sub>The four-arch monument floodlit in an open paved plaza</sub></td>
+  <td width="50%"><img src="backgrounds/deccan-night-golkonda.jpg" alt="Golkonda Fort"><br><b>Golkonda Fort</b><br><sub>Ramparts climbing the hill under a star field</sub></td>
+</tr>
+<tr>
+  <td><img src="backgrounds/deccan-night-qutub-tombs.jpg" alt="Qutub Shahi Tombs"><br><b>Qutub Shahi Tombs</b><br><sub>Domed mausoleums beside a still reflecting pool</sub></td>
+  <td><img src="backgrounds/deccan-night-skyline.jpg" alt="Durgam Cheruvu bridge"><br><b>Durgam Cheruvu bridge</b><br><sub>The cable bridge and HITEC City towers over the lake</sub></td>
+</tr>
+<tr>
+  <td><img src="backgrounds/deccan-night-chowmahalla.jpg" alt="Chowmahalla Palace"><br><b>Chowmahalla Palace</b><br><sub>The courtyard fountain lit warm gold</sub></td>
+  <td><img src="backgrounds/deccan-night-buddha.jpg" alt="Hussain Sagar Buddha"><br><b>Hussain Sagar Buddha</b><br><sub>The lake statue glowing under the Milky Way</sub></td>
+</tr>
+<tr>
+  <td><img src="backgrounds/deccan-night-irani-cafe.jpg" alt="Irani cafe"><br><b>Irani cafe</b><br><sub>Irani chai and an Osmania biscuit on a marble table</sub></td>
+  <td><img src="backgrounds/deccan-night-biryani.jpg" alt="Hyderabadi feast"><br><b>Hyderabadi feast</b><br><sub>Dum biryani, seekh kebabs, and raita</sub></td>
+</tr>
+</table>
 
 ## What Omarchy themes from this
 
