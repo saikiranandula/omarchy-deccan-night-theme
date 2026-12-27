@@ -7,7 +7,7 @@ from those scenes: gold on deep indigo, with pearl-cream text.
 Inspired by the [Japan Night](https://github.com/devgtv/omarchy-japan-night-theme)
 theme.
 
-![Deccan Night wallpapers](preview.png)
+![Deccan Night on an Omarchy desktop](preview.png)
 
 ## Install
 
