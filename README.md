@@ -64,6 +64,8 @@ From `colors.toml`, Omarchy colors the terminals (Alacritty, Foot, Kitty,
 Ghostty), Neovim, btop, GTK and Qt applications, and the Omarchy shell (bar,
 widgets, notifications).
 
+![Neovim, fastfetch, and btop in Deccan Night](screenshots/apps.png)
+
 ## How the wallpapers were made
 
 The wallpapers are generated with OpenAI's gpt-image-2 model through the Vercel
