@@ -72,12 +72,14 @@ const SHOTS = {
     'jade-green garden tint, serene and silent. ' + STYLE,
   'deccan-night-skyline':
     'Modern Hyderabad skyline at night with a clean realistic cable-stayed bridge over ' +
-    'a calm urban lake, inspired by the Durgam Cheruvu bridge: a single tall central ' +
-    'pylon with a neat symmetric fan of steel cables in correct structural proportion, ' +
-    'the bridge deck lit with warm lights, HITEC City glass office towers glowing on the ' +
-    'far shore, mirror-still warm and cool reflections on the dark water, deep indigo ' +
-    'starlit sky. Structurally accurate architecture, correct perspective, straight ' +
-    'clean lines, absolutely no distorted or warped or melting structures. ' + STYLE,
+    'a calm urban lake, inspired by the Durgam Cheruvu cable bridge: TWO tall pylons, ' +
+    'one rising at each end of the main span, each pylon carrying its own neat symmetric ' +
+    'fan of steel cables in correct structural proportion. Exactly two pylons of equal ' +
+    'height, clearly separated along the deck. The bridge deck lit with warm lights, ' +
+    'HITEC City glass office towers glowing on the far shore, mirror-still warm and cool ' +
+    'reflections on the dark water, deep indigo starlit sky. Structurally accurate ' +
+    'architecture, correct perspective, straight clean lines, absolutely no distorted or ' +
+    'warped or melting structures. ' + STYLE,
   'deccan-night-irani-cafe':
     'A quiet vintage Irani cafe interior in Hyderabad at night, warm and cozy, empty ' +
     'with no people. On a marble-top table in the foreground stands a glass of authentic ' +
@@ -90,14 +92,24 @@ const SHOTS = {
   'deccan-night-chowmahalla':
     'Chowmahalla Palace courtyard in Hyderabad at night: an ornate arched facade and ' +
     'a central fountain lit in warm golden light, empty and regal, deep indigo sky. ' + STYLE,
+  // Rendered as realistic food photography (no painterly STYLE) so the rice reads as
+  // real basmati, while keeping the theme's warm-night palette so it blends with the set.
   'deccan-night-biryani':
-    'An authentic Hyderabadi feast still life at night on a dark polished wooden table, ' +
-    'warm golden lamplight, cozy and inviting, empty with no people. A traditional copper ' +
-    'handi and a plate of fragrant Hyderabadi dum biryani: long fluffy basmati rice with ' +
-    'saffron and turmeric streaks, tender pieces of meat, fried onions and fresh mint. ' +
-    'Beside it a platter of grilled seekh and boti kebabs with a wedge of lemon and rings ' +
-    'of raw onion, and a small bowl of raita. Soft steam rising, rich warm tones, deep ' +
-    'shadows, elegant and appetizing. ' + STYLE,
+    'Cinematic realistic food photography of an authentic Hyderabadi dum biryani at night, ' +
+    'shot on a DSLR with a fast prime lens and shallow depth of field, soft warm golden ' +
+    'lamplight. A traditional hammered copper handi and a decorated plate of biryani on a ' +
+    'dark polished wooden table. The rice is real long-grain basmati: slender, elongated, ' +
+    'needle-shaped grains, each grain several times longer than it is wide, glossy and ' +
+    'slightly translucent, loosely separated. The grains are NOT round, NOT short, NOT ' +
+    'puffed, NOT swollen, NOT spherical, not puffed rice, not murmura, not pearls, not ' +
+    'orzo. Natural mix of colours: some grains stained deep saffron orange and turmeric ' +
+    'yellow, many creamy white. Tender chunks of cooked mutton on the bone, golden fried ' +
+    'onions (birista), fresh mint and coriander, a few whole spices (cardamom, bay leaf, ' +
+    'star anise). Beside it a plate of grilled seekh and boti kebabs, rings of raw onion, ' +
+    'a lemon wedge, and a small bowl of raita. Soft steam rising. Deep indigo night sky ' +
+    'and a distant warmly floodlit Deccan dome softly blurred in the background, warm gold ' +
+    'and pearl-cream tones, deep shadows, rich and appetizing, highly detailed, ' +
+    'photorealistic, no people, no text or watermark, ultra-wide desktop wallpaper.',
   'deccan-night-buddha':
     'The giant monolithic Buddha statue standing on Gibraltar Rock island in the middle ' +
     'of Hussain Sagar lake in Hyderabad at night: the stone Buddha softly floodlit in ' +
