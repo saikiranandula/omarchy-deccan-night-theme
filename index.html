@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deccan Night — a Hyderabad-at-night Omarchy theme</title>
+<meta name="description" content="Deccan Night: a dark Omarchy theme built around Hyderabad after dark. Gold on deep indigo, pearl-cream text, eight AI-painted monument wallpapers.">
+<meta property="og:title" content="Deccan Night — an Omarchy theme">
+<meta property="og:description" content="Gold on deep indigo, pearl-cream text. Eight wallpapers of Hyderabad's monuments, skyline and food under warm floodlights.">
+<meta property="og:image" content="preview.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e1626">
+<style>
+  :root{
+    --accent:#c9a24b; --accent-bright:#e0c072;
+    --bg:#0e1626; --bg-dark:#0a1019; --bg-darker:#070b12; --bg-light:#182338;
+    --fg:#e7dcc4; --fg-dim:#8a8168; --fg-bright:#f5eeda;
+    --selection:#2a3550; --muted:#5c5340;
+    --red:#c07a63; --yellow:#d1a94f; --orange:#c98a4b; --green:#6f9c7a;
+    --cyan:#5f9a95; --blue:#5b7aa8; --magenta:#a56a86; --brown:#4a3826;
+    --b-red:#d4917b; --b-yellow:#e0c072; --b-green:#87b291; --b-cyan:#7fb3ad;
+    --b-blue:#7d97bd; --b-magenta:#bb87a0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg-dark); color:var(--fg);
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{color:var(--accent-bright)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  section{padding:72px 0}
+  h2{font-size:1.9rem;color:var(--fg-bright);letter-spacing:.3px;margin-bottom:8px;font-weight:650}
+  .lead{color:var(--fg-dim);max-width:620px;margin-bottom:36px}
+
+  /* Hero */
+  .hero{
+    position:relative; min-height:78vh; display:flex; align-items:flex-end;
+    background:
+      linear-gradient(180deg, rgba(10,16,25,.35) 0%, rgba(10,16,25,.72) 55%, var(--bg-dark) 100%),
+      url("backgrounds/deccan-night-charminar.jpg") center/cover no-repeat;
+    border-bottom:1px solid rgba(201,162,75,.18);
+  }
+  .hero .wrap{padding-bottom:56px;padding-top:56px}
+  .eyebrow{color:var(--accent);font-size:.8rem;letter-spacing:3px;text-transform:uppercase;font-weight:600}
+  .hero h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;color:var(--fg-bright);margin:10px 0 14px;font-weight:700;letter-spacing:.5px}
+  .hero p{font-size:1.18rem;color:var(--fg);max-width:560px}
+  .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+  .btn{display:inline-block;padding:12px 22px;border-radius:9px;font-weight:600;font-size:.98rem;border:1px solid transparent;transition:.15s}
+  .btn-primary{background:var(--accent);color:#1a1205}
+  .btn-primary:hover{background:var(--accent-bright);color:#1a1205}
+  .btn-ghost{border-color:rgba(231,220,196,.28);color:var(--fg)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent-bright)}
+
+  /* Install */
+  .cmd{
+    display:flex;align-items:center;gap:14px;background:var(--bg-darker);
+    border:1px solid rgba(201,162,75,.22);border-radius:10px;padding:16px 18px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.95rem;
+    color:var(--fg-bright);overflow-x:auto;
+  }
+  .cmd .prompt{color:var(--green);user-select:none}
+  .cmd button{
+    margin-left:auto;background:transparent;border:1px solid rgba(231,220,196,.25);
+    color:var(--fg-dim);border-radius:7px;padding:6px 12px;cursor:pointer;font-size:.8rem;white-space:nowrap
+  }
+  .cmd button:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* Palette */
+  .swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+  .sw{border-radius:11px;overflow:hidden;background:var(--bg);border:1px solid rgba(255,255,255,.05)}
+  .sw .chip{height:88px}
+  .sw .meta{padding:11px 13px}
+  .sw .name{font-weight:600;color:var(--fg-bright);font-size:.92rem}
+  .sw .hex{font-family:ui-monospace,Menlo,monospace;color:var(--fg-dim);font-size:.82rem;text-transform:uppercase}
+  .sw .from{color:var(--muted);font-size:.76rem;margin-top:2px}
+  .grouplabel{color:var(--accent);font-size:.78rem;letter-spacing:2px;text-transform:uppercase;font-weight:600;margin:34px 0 14px}
+
+  /* Terminal demo */
+  .term{background:var(--bg-darker);border:1px solid rgba(201,162,75,.18);border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  .term .bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:var(--bg);border-bottom:1px solid rgba(255,255,255,.05)}
+  .dot{width:12px;height:12px;border-radius:50%}
+  .term .title{margin-left:10px;color:var(--fg-dim);font-size:.82rem;font-family:ui-monospace,Menlo,monospace}
+  .term pre{padding:22px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.75;overflow-x:auto}
+  .term .c-green{color:var(--b-green)} .term .c-blue{color:var(--b-blue)} .term .c-accent{color:var(--accent)}
+  .term .c-magenta{color:var(--b-magenta)} .term .c-cyan{color:var(--b-cyan)} .term .c-yellow{color:var(--b-yellow)}
+  .term .c-red{color:var(--b-red)} .term .c-fg{color:var(--fg)} .term .c-dim{color:var(--fg-dim)}
+  .ansi{display:flex;gap:6px;margin-top:4px}
+  .ansi span{width:26px;height:18px;border-radius:4px;display:inline-block}
+
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .card{background:var(--bg);border:1px solid rgba(255,255,255,.05);border-radius:13px;overflow:hidden;transition:.18s}
+  .card:hover{transform:translateY(-4px);border-color:rgba(201,162,75,.35)}
+  .card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+  .card .cap{padding:14px 16px}
+  .card .cap b{color:var(--fg-bright);font-weight:600}
+  .card .cap p{color:var(--fg-dim);font-size:.86rem;margin-top:3px}
+
+  footer{border-top:1px solid rgba(201,162,75,.15);padding:40px 0 60px;color:var(--fg-dim);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+  .notice{background:rgba(201,162,75,.07);border:1px solid rgba(201,162,75,.2);border-radius:10px;padding:14px 18px;color:var(--fg-dim);font-size:.9rem;margin-top:26px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Omarchy theme · Hyderabad after dark</div>
+    <h1>Deccan Night</h1>
+    <p>Gold on deep indigo, pearl-cream text. A dark desktop built from the
+       floodlit monuments, skyline and food of Hyderabad at night.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://themes.omarchy.org/themes/deccan-night">View on the marketplace</a>
+      <a class="btn btn-ghost" href="https://github.com/saikiranandula/omarchy-deccan-night-theme">GitHub repository</a>
+    </div>
+  </div>
+</header>
+
+<section id="install">
+  <div class="wrap">
+    <h2>Install</h2>
+    <p class="lead">One command. Omarchy clones the theme and applies it right away.</p>
+    <div class="cmd">
+      <span class="prompt">$</span>
+      <code id="installcmd">omarchy theme install https://github.com/saikiranandula/omarchy-deccan-night-theme.git</code>
+      <button onclick="copyCmd(this)">Copy</button>
+    </div>
+    <div class="notice">Already installed? Switch back to it any time with
+      <code style="color:var(--fg-bright)">omarchy theme set deccan-night</code>,
+      and cycle its wallpapers with <code style="color:var(--fg-bright)">omarchy theme bg next</code>.</div>
+  </div>
+</section>
+
+<section id="palette" style="background:var(--bg)">
+  <div class="wrap">
+    <h2>The Deccan Gold palette</h2>
+    <p class="lead">Every colour is pulled from the wallpapers themselves — monument
+      floodlight gold on a Deccan night sky. Omarchy builds the terminal, editor
+      and application colours from this one file.</p>
+
+    <div class="grouplabel">Core</div>
+    <div class="swatches" id="core"></div>
+
+    <div class="grouplabel">Terminal — normal</div>
+    <div class="swatches" id="normal"></div>
+
+    <div class="grouplabel">Terminal — bright</div>
+    <div class="swatches" id="bright"></div>
+  </div>
+</section>
+
+<section id="terminal">
+  <div class="wrap">
+    <h2>In the terminal</h2>
+    <p class="lead">How the palette reads where you spend the day — a prompt, some
+      syntax, and the sixteen ANSI colours.</p>
+    <div class="term">
+      <div class="bar">
+        <span class="dot" style="background:var(--red)"></span>
+        <span class="dot" style="background:var(--yellow)"></span>
+        <span class="dot" style="background:var(--green)"></span>
+        <span class="title">foot — deccan-night</span>
+      </div>
+<pre><span class="c-green">~/deccan-night</span> <span class="c-accent">❯</span> <span class="c-fg">git status</span>
+<span class="c-dim">On branch</span> <span class="c-magenta">main</span>
+<span class="c-dim">Your branch is up to date.</span>
+
+<span class="c-blue">def</span> <span class="c-yellow">paint_night</span>(<span class="c-fg">scene</span>): <span class="c-dim"># generate.mjs</span>
+    <span class="c-fg">palette</span> = <span class="c-cyan">"gold on deep indigo"</span>
+    <span class="c-blue">return</span> <span class="c-fg">render</span>(<span class="c-fg">scene</span>, <span class="c-fg">palette</span>)
+
+<span class="c-dim">ANSI</span>
+<div class="ansi">
+  <span style="background:var(--red)"></span><span style="background:var(--yellow)"></span><span style="background:var(--green)"></span><span style="background:var(--cyan)"></span><span style="background:var(--blue)"></span><span style="background:var(--magenta)"></span>
+  <span style="background:var(--b-red)"></span><span style="background:var(--b-yellow)"></span><span style="background:var(--b-green)"></span><span style="background:var(--b-cyan)"></span><span style="background:var(--b-blue)"></span><span style="background:var(--b-magenta)"></span>
+</div></pre>
+    </div>
+  </div>
+</section>
+
+<section id="wallpapers" style="background:var(--bg)">
+  <div class="wrap">
+    <h2>Eight wallpapers</h2>
+    <p class="lead">All set at night, warm-lit, and empty of people, so they stay
+      legible behind terminal windows and text.</p>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Deccan Night · built by Sai Kiran Nandula · MIT licensed</span>
+    <span><a href="https://themes.omarchy.org/themes/deccan-night">Marketplace</a> · <a href="https://github.com/saikiranandula/omarchy-deccan-night-theme">GitHub</a> · <a href="https://omarchy.org">Omarchy</a></span>
+  </div>
+</footer>
+
+<script>
+  const core=[
+    ["Accent","#c9a24b","monument floodlight gold"],
+    ["Background","#0e1626","Deccan night sky"],
+    ["Foreground","#e7dcc4","pearl cream"],
+    ["Selection","#2a3550","dusk haze"],
+    ["Bright text","#f5eeda","lamplit marble"],
+    ["Muted","#5c5340","weathered stone"],
+  ];
+  const normal=[
+    ["Red","#c07a63"],["Yellow","#d1a94f"],["Orange","#c98a4b"],["Green","#6f9c7a"],
+    ["Cyan","#5f9a95"],["Blue","#5b7aa8"],["Magenta","#a56a86"],["Brown","#4a3826"],
+  ];
+  const bright=[
+    ["Red","#d4917b"],["Yellow","#e0c072"],["Green","#87b291"],
+    ["Cyan","#7fb3ad"],["Blue","#7d97bd"],["Magenta","#bb87a0"],
+  ];
+  const walls=[
+    ["deccan-night-charminar.jpg","Charminar","The four minarets lit gold against the night"],
+    ["deccan-night-golkonda.jpg","Golkonda Fort","Ramparts climbing the hill under a star field"],
+    ["deccan-night-qutub-tombs.jpg","Qutub Shahi Tombs","Domed mausoleums beside a still reflecting pool"],
+    ["deccan-night-skyline.jpg","Durgam Cheruvu bridge","The cable bridge and HITEC City towers over the lake"],
+    ["deccan-night-chowmahalla.jpg","Chowmahalla Palace","The courtyard fountain lit warm gold"],
+    ["deccan-night-buddha.jpg","Hussain Sagar Buddha","The lake statue glowing under the Milky Way"],
+    ["deccan-night-irani-cafe.jpg","Irani caf\u00e9","Irani chai and an Osmania biscuit on marble"],
+    ["deccan-night-biryani.jpg","Hyderabadi feast","Dum biryani, seekh kebabs, and raita"],
+  ];
+  function lum(hex){const n=parseInt(hex.slice(1),16);const r=(n>>16)&255,g=(n>>8)&255,b=n&255;return(0.299*r+0.587*g+0.114*b)/255}
+  function swatch(name,hex,from){
+    const txt=lum(hex)>0.55?"#1a1205":"#f5eeda";
+    return `<div class="sw"><div class="chip" style="background:${hex};color:${txt};display:flex;align-items:flex-end;padding:10px;font-size:.78rem;font-family:ui-monospace,monospace">${hex.toUpperCase()}</div>`+
+      `<div class="meta"><div class="name">${name}</div>`+(from?`<div class="from">${from}</div>`:"")+`</div></div>`;
+  }
+  document.getElementById("core").innerHTML=core.map(c=>swatch(c[0],c[1],c[2])).join("");
+  document.getElementById("normal").innerHTML=normal.map(c=>swatch(c[0],c[1],"")).join("");
+  document.getElementById("bright").innerHTML=bright.map(c=>swatch(c[0],c[1],"")).join("");
+  document.getElementById("gallery").innerHTML=walls.map(w=>
+    `<div class="card"><img loading="lazy" src="backgrounds/${w[0]}" alt="${w[1]}">`+
+    `<div class="cap"><b>${w[1]}</b><p>${w[2]}</p></div></div>`).join("");
+  function copyCmd(btn){
+    navigator.clipboard.writeText(document.getElementById("installcmd").textContent).then(()=>{
+      const t=btn.textContent;btn.textContent="Copied";setTimeout(()=>btn.textContent=t,1400);
+    });
+  }
+</script>
+</body>
+</html>
